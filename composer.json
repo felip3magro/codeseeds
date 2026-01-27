@@ -3,7 +3,7 @@
     "description": "CodeSeeds é um projeto que visa criar objetos simples que poderão ser utilizados em um projeto",
     "type": "library",
     "require-dev": {
-        "phpunit/phpunit": "9.2.6"
+        "phpunit/phpunit": "9.6.33"
     },
     "license": "MIT",
     "authors": [
